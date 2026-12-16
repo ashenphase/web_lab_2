@@ -15,7 +15,7 @@ body {
     line-height: 1.6;
 }
 
-/* Фон на весь экран + центрирование формы */
+/* Фон */
 .login-wrapper {
     min-height: 100vh;
     display: flex;
